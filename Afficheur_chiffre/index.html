@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFFICHEUR-CHIFFRE</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body{
+            background-color: lightgray;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 50px;
+            }
+
+        #screen{
+            font-size: 80px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            margin: 30px auto;
+            width: 200px;
+           
+        }
+
+        button{
+            font-size: 40px;
+            padding: 20px 40px;
+            margin: 10px;
+            background-color: rgb(6, 173, 6);
+            color:white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            
+        }
+        
+        button:hover {
+            background-color: greenyellow;
+           
+            
+        }
+
+        
+
+
+
+
+    </style>
+</head>
+<body>
+    <h1>Clique sur un chiffre</h1>
+
+    <div id="screen">0</div>
+
+    <button onclick="afficher(1)">1</button>
+     <button onclick="afficher(2)">2</button>
+    <button onclick="afficher(3)">3</button>
+    <button onclick="reinitialiser()">Effacer</button>
+    
+
+
+
+    <script>
+
+       
+    function afficher(chiffre) {
+        document.getElementById('screen').textContent = chiffre;
+    }
+
+    function reinitialiser() {
+        document.getElementById('screen').textContent = '0';
+    }
+
+    </script>
+</body>
+</html>
